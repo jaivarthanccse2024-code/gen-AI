@@ -1,0 +1,5 @@
+Experiment 8: Image Generation Application Using Diffusion Models - Output
+============================================================
+
+Image generated and saved as generated_city.png
+(A 512x512 PNG image showing a futuristic city skyline with warm sunset lighting is produced and saved to disk.)

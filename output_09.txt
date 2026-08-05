@@ -1,0 +1,6 @@
+Experiment 9: Multimodal AI Application Integrating Text And Image Inputs - Output
+============================================================
+
+Generated Caption: a dog running through a grassy field
+Question: What animal is in the picture?
+Answer: dog
